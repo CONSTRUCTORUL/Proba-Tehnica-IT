@@ -1,19 +1,6 @@
-.input-wrapper{
-    height: 50px;
-    width: 100%;
-    display: flex;
-    justify-content: space-around;
-    border-bottom: 2px solid white;
-}
-
-input{
-    height: 30%;
-    width: 80%;
-    border-width:0px;
-    border:none;
-    background: none;
-}
-
-img{
-    height: 70%;
-}
+.input-wrapper { display: flex; align-items: center; gap: .75em; min-height: clamp(48px, 4.4vw, 84px); padding: .2em .5em; border-bottom: 1px solid #aebeff; }
+.input-wrapper img { width: clamp(20px, 1.85vw, 34px); height: clamp(24px, 2.3vw, 40px); object-fit: contain; }
+.input-wrapper input { width: 100%; min-width: 0; padding: .45em 0; border: 0; color: white; background: none; font-size: clamp(14px, 1.05vw, 20px); }
+.input-wrapper input::placeholder { color: #f0f3ff; }
+.input-wrapper:focus-within { outline: 2px solid #ffca45; outline-offset: 2px; }
+.input-wrapper input:focus { outline: 0; }

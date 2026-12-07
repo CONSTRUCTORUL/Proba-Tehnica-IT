@@ -1,0 +1,14 @@
+node_modules/
+dist/
+backups/
+references/
+verification/
+backend/data/
+backend/uploads/
+*.log
+.env
+*.docx
+*.zip
+.DS_Store
+.vscode/
+.idea/
